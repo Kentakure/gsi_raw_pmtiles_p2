@@ -1,0 +1,54 @@
+{
+  "config": {
+    "excludeMergePMTiles": false,
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": false,
+    "excludeCatalogJson": false,
+    "excludeViewerData": false,
+    "excludeGitManagement": false
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-11T02:00:38.637+09:00",
+      "bytes": 436558829
+    },
+    {
+      "timestamp": "2026-12-11T03:13:08.170+09:00",
+      "bytes": 437157978
+    },
+    {
+      "timestamp": "2026-12-11T03:13:57.650+09:00",
+      "bytes": 437157978
+    },
+    {
+      "timestamp": "2026-12-11T03:30:05.862+09:00",
+      "bytes": 437157978
+    },
+    {
+      "timestamp": "2026-12-11T03:44:41.000+09:00",
+      "bytes": 437157978
+    },
+    {
+      "timestamp": "2026-12-11T03:52:05.588+09:00",
+      "bytes": 437157978
+    },
+    {
+      "timestamp": "2026-12-11T04:15:57.743+09:00",
+      "bytes": 437157978
+    },
+    {
+      "timestamp": "2026-12-11T05:17:06.049+09:00",
+      "bytes": 437157978
+    }
+  ],
+  "history_limit": 10,
+  "over1GB": false,
+  "splitTier": "national",
+  "pagedDatasets": {},
+  "region_blocks": {},
+  "paths": {},
+  "JsonInformation": {
+    "fileName": "paths.config.json",
+    "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\gsi_raw_pmtiles_p2\\paths.config.json"
+  }
+}
